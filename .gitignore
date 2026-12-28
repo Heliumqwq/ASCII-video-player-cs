@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+build/
+src/bin/
+src/obj/
+ffmpeg.exe
+_cs_*.png
+*.bak
